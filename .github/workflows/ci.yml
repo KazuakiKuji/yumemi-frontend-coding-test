@@ -17,10 +17,7 @@ jobs:
       # Dependabot の lockfile は npm 11 形式のため、Node 22 同梱の npm 10 では npm ci が失敗する
       - run: npm install -g npm@11
       - run: npm ci
-      - run: npm test -- --watchAll=false --passWithNoTests
+      - run: npm test -- --run --passWithNoTests
         env:
           CI: true
-      # 既存コードに lint 警告があるため、警告をエラー扱いにしない
       - run: npm run build
-        env:
-          CI: false

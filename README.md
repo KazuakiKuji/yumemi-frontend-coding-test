@@ -3,6 +3,8 @@ https://dckk0302.github.io/yumemi-frontend-coding-test/
 
 ## 導入方法
 
+Node.js は `^22.22.2`、`^24.15.0`、`>=26.0.0` のいずれかが必要です。
+
 ```bash
 git clone https://github.com/dcKK0302/yumemi-frontend-coding-test.git
 cd yumemi-frontend-coding-test

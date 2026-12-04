@@ -5,8 +5,8 @@ import axios from 'axios';
  * @returns {Promise<Array>} - 都道府県情報の配列
  */
 export const fetchPrefectures = async () => {
-    const url = `${process.env.REACT_APP_API_URL}/api/v1/prefectures`;
-    const api = process.env.REACT_APP_API_KEY;
+    const url = `${import.meta.env.REACT_APP_API_URL}/api/v1/prefectures`;
+    const api = import.meta.env.REACT_APP_API_KEY;
     try {
         const response = await axios.get(url, {
             headers: { 'X-API-KEY': api },
