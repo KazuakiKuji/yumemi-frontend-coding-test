@@ -14,6 +14,8 @@ jobs:
         with:
           node-version: 22
           cache: npm
+      # Dependabot の lockfile は npm 11 形式のため、Node 22 同梱の npm 10 では npm ci が失敗する
+      - run: npm install -g npm@11
       - run: npm ci
       - run: npm test -- --watchAll=false --passWithNoTests
         env:
