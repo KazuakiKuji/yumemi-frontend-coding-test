@@ -9,8 +9,8 @@ class PopulationService {
      * APIのURLとAPIキーを環境変数から取得する
      */
     constructor() {
-        this.apiUrl = process.env.REACT_APP_API_URL;
-        this.apiKey = process.env.REACT_APP_API_KEY;
+        this.apiUrl = import.meta.env.REACT_APP_API_URL;
+        this.apiKey = import.meta.env.REACT_APP_API_KEY;
     }
 
     /**
